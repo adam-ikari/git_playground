@@ -2,6 +2,7 @@
   <div class="hello-world">
     <h2>{{ msg }}</h2>
     <p>This is a simple component added to the project.</p>
+    <div>beyond compares</div>
     <button @click="incrementCounter">Clicked {{ count }} times</button>
     <button @click="incrementCounter">Clicked {{ count }} times</button>
   </div>
