@@ -3,6 +3,7 @@
     <h2>{{ msg }}</h2>
     <p>This is a simple component added to the project.</p>
     <button @click="incrementCounter">Clicked {{ count }} times</button>
+    <button @click="incrementCounter">Clicked {{ count }} times</button>
   </div>
 </template>
 
